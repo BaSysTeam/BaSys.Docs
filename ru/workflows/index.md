@@ -4,6 +4,8 @@
 
 [Параметры процессов](workflowParameters.md)
 
+[Триггеры процессов](workflowTriggers.md)
+
 [Шаг "Скрипт"](scriptStep.md)
 
 [Шаг "HTTP Connector"](httpConnectorStep.md)
